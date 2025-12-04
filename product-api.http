@@ -1,0 +1,14 @@
+###
+GET http://localhost:8000/api/apiproducts
+###
+GET http://localhost:8000/api/apiproducts/3
+###
+POST http://localhost:8000/api/apiproducts
+Content-Type: multipart/form-data
+
+--form
+title=Laptop Gaming
+description=Laptop Baru
+price=15000000
+stock=20
+image=@/home/yanyanirawan/Documents/PERSONAL-APPLICATION/NEW-TRANSCRIPT-ACADEMIC/tandatangan.jpg
